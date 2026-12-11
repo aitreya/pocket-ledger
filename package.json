@@ -1,7 +1,7 @@
 {
   "name": "pocket-ledger",
   "main": "expo-router/entry",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "dependencies": {
     "@expo-google-fonts/geist": "^0.4.2",
     "@expo/ui": "~56.0.18",
