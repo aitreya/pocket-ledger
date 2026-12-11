@@ -1,0 +1,11 @@
+From: alerts <alerts@hdfcbank.bank.in>
+To: user@example.com
+Subject: Account update for your HDFC Bank A / c
+Date: Tue, 01 Dec 2026 09:02:11 +0530
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: H7
+X-Fixture-Note: sanitized; all personal values are fake
+
+<html><body><form><Div><p style='padding:2% 0px 0px;'>Dear Customer, <br/><br/>Rs.1000.00  has been debited from HDFC Bank Account Number XXXXXXXXXX2222 towards EXAMPLE CLEARING CORP LTD/PO0001  with UMRN HDFC0000000000000007  on 01-Dec-2026.<br/><br/>Assuring you of our best services at all times.<br/><br/>If you have not done above transaction, please immediately call on 18002586161 to report such transaction.<br/><br/>Warm Regards,<br/>HDFC Bank.<br/><br/>If you wish to modify alert type or unsubscribe from Insta Alerts, login to NetBanking>Insta Alerts or visit your Branch. </p></Div></form></body></html></br>

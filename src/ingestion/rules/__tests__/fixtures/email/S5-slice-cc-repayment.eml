@@ -1,0 +1,62 @@
+From: slice <noreply@slice.bank.in>
+To: user@example.com
+Subject: Payment received for your slice credit card
+Date: Mon, 23 Nov 2026 10:42:17 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: S5
+X-Fixture-Note: sanitized; all personal values are fake
+
+<html><head></head><body>
+<div style="display:none;white-space:nowrap;font:15px courier;line-height:0;"> </div>
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tbody><tr>
+    <td align="center">
+      <table border="0" cellpadding="0" cellspacing="0" class="tbl_main" width="600">
+        <tbody><tr>
+          <td align="center" valign="top"><table align="center" border="0" cellpadding="0" cellspacing="0" width="510" class="tbl_main">
+                          <tbody><tr>
+                            <td align="left" valign="top"><a href="https://example.invalid/slice"> <img alt="Slice" border="0" src="https://example.invalid/slice-logo.png" width="100"></a></td>
+                          </tr>
+                          <tr>
+                            <td align="left" valign="top">Hi Alex,</td>
+                          </tr>
+                          <tr>
+                            <td align="left" valign="top">We’ve received your repayment of ₹500 for the slice credit card. The amount has been successfully credited to your card account. </td>
+                          </tr>
+                          <tr>
+                            <td align="left" valign="top">Thank you for staying on top of your payments 💜 </td>
+                          </tr>
+                          <tr>
+                            <td align="left" valign="top"><table align="left" border="0" cellpadding="0" cellspacing="0" width="166">
+
+                              </table></td>
+                          </tr>
+                          <tr>
+                            <td align="left" valign="top">
+                              Cheers,<br>
+                              Team <span style="color: #9E2BCF; font-weight: 600;">slice</span></td>
+                          </tr>
+                          <tr>
+                            <td align="center" valign="top"><table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                <tbody><tr>
+                                  <td align="left" valign="top">Make now epic!</td>
+                                </tr>
+                                <tr>
+                                  <td align="left" valign="top">To talk to us, drop an email to <a href="mailto:help@slice.bank.in">help@slice.bank.in</a></td>
+                                </tr>
+                                <tr>
+                                  <td align="left" valign="top">© slice small finance bank. All rights reserved.</td>
+                                </tr>
+                              </tbody></table></td>
+                          </tr>
+                        </tbody></table></td>
+        </tr>
+      </tbody></table>
+      </td>
+  </tr>
+</tbody></table>
+<img alt="" src="https://example.invalid/pixel" style="display: none; width: 1px; height: 1px;">
+</body></html>

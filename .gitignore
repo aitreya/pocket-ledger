@@ -1,0 +1,56 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+example
+
+# generated native folders
+/ios
+/android
+
+# local Expo module build output (Gradle)
+modules/**/build/
+modules/**/.gradle/
+modules/**/.cxx/
+
+
+plan/extras/parser-core
+# Raw bank emails with real personal data (sanitized copies live in src/ingestion/rules/__tests__/fixtures/email)
+plan/extras/email samples/
+
+# Device screenshots: they show real bank transactions
+plan/redesign/screenshots/

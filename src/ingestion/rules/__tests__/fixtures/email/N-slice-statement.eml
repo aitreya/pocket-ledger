@@ -1,0 +1,30 @@
+From: slice <noreply@slice.bank.in>
+To: user@example.com
+Subject: Your November 2026 slice bank statement is here
+Date: Tue, 08 Dec 2026 04:13:50 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: NEG-SLICE-STATEMENT
+X-Fixture-Note: sanitized; all personal values are fake
+
+<html lang="en"><head><style>
+         * { margin: 0; padding: 0; box-sizing: border-box; }
+         .text { font-size: 20px; font-weight: 400; line-height: 28px; }
+         a { color: #ffffff; text-decoration: none; }
+         .footer-main { color: #fff !important; padding: 38px 32px 120px 32px; }
+      </style></head>
+<body>
+<table width="456" cellspacing="0" cellpadding="0" border="0" align="center"><tbody>
+<tr><td><a href="https://example.invalid/slice"><img src="https://example.invalid/slice-logo.png" width="100"></a></td></tr>
+<tr><td>Hi Alex,</td></tr>
+<tr><td>Your savings bank account statement for November 2026 is here. A snapshot of how your money moved, and grew, across your savings and atoms.</td></tr>
+<tr><td>This month, here's what you earned in interest:</td></tr>
+<tr><td><table><tr><td>•</td><td>slice savings account: ₹12.34</td></tr><tr><td>•</td><td>slice atom: ₹56.78</td></tr></table></td></tr>
+<tr><td>A little from here, a little from there, it all adds up. 🌿</td></tr>
+<tr><td>Your file is password protected. Use your date of birth in DDMMYYYY format to open it. For example, if your DOB is 15/07/1998, your password is 15071998.</td></tr>
+<tr><td>Cheers, Team slice</td></tr>
+<tr><td>To talk to us, drop an email to help@slice.bank.in</td></tr>
+<tr><td>© slice small finance bank. All rights reserved.</td></tr>
+</tbody></table>
+</body></html>

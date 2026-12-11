@@ -1,0 +1,69 @@
+From: HDFC Bank InstaAlerts <alerts@hdfcbank.bank.in>
+To: user@example.com
+Subject: We noticed a transaction on your Credit Card
+Date: Mon, 06 Jul 2026 17:49:55 +0530
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: H2
+X-Fixture-Note: sanitized; all personal values are fake
+
+<!doctype html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>HDFC BANK</title><!-- Facebook sharing information tags -->
+    <!--<meta property="og:title" content="HDFC BANK" />-->
+    <style type="text/css">
+        @media screen and (min-device-width: 320px) and (max-device-width: 768px) {
+            table { width: 100%; }
+            .td { padding: 0px 25px; text-align: left; }
+        }
+    </style>
+</head>
+<body>
+    <table width="600" border="0" cellspacing="0" cellpadding="0" align="center">
+        <tbody>
+            <tr>
+                <td><table width="100%"><tbody><tr><td valign="top"><a href="https://example.invalid/banner" target="_blank"><img src="https://example.invalid/banner.jpg" alt width="100%" border="0"></a></td></tr></tbody></table></td>
+            </tr>
+            <tr>
+                <td height="20"></td>
+            </tr>
+            <tr>
+                <td>
+                    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                        <tbody>
+                            <tr>
+                                <td height></td>
+                            </tr>
+                            <tr>
+                                <td align="left" valign="middle" class="td esd-text">Dear Customer,<br><br>Greetings from HDFC Bank.<br><br>Thank you for using your HDFC Bank Credit Card ending in <b>1111</b>.You made a transaction of <b>Rs. 133.00</b> at <b>RAZ*Examplefood</b> on <b>06-07-2026 17:49:48</b>.<br><b>Authorization code:</b> 000123<br><br><b>Important Note:</b><br>If you did not authorise this transaction, please act immediately. Your safety is our top priority, and we are here to help.<br><br><b>What You Can Do:</b><ol><li><b>Report Unauthorised Transaction</b></li><ul><li>Call HDFC Bank Helpline at <b>1800 258 6161</b></li><li>Submit the Online Dispute Form: <b><a href ="https://example.invalid/dispute">Click Here</a></b></li><li>Email us at: <a href="mailto:cc.disputes@hdfc.bank.in">cc.disputes@hdfc.bank.in</a></li></ul><b><li>Report Cyber Fraud</li></b><ul><li>Visit: https://cybercrime.gov.in</li><li>Call the National Cyber Crime Helpline at <b>1930</b></li><li>File a complaint: https://cybercrime.gov.in/Webform/Crime_AuthoLogin.aspx</li></ul><b><li>Block Your Credit Card:</li></b><b>Via NetBanking</b><ul><li>Log in with your <b>Customer ID</b> and <b>Password</b></li><li>Go to the <b>'Cards'</b> tab</li><li>Select 'Request' > <b>'Credit Card Hotlisting'</b></li></ul><b>Via SMS</b><br><ul><li>From your registered mobile number, type <b>BLOCK CC 1111</b></li><li>Send it to <b>730808080</b></li></ul></ol><br><b>Need Help?</b><br>Call us at <b>1800 1600</b> or <b>1800 2600</b> (Toll-free, across India)<br><br>Thank you for banking with us.<br><br>Warm Regards,<br><b>HDFC Bank</b><br><br><i>(This is a system-generated email.Please do not reply)</i>
+</td>
+                            </tr>
+                            <tr>
+                                <td height="25"></td>
+                            </tr>
+                            <tr>
+                                <td align="left" valign="middle" class="td esd-text">
+
+</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><img src="https://example.invalid/scam-banner.jpg" alt width="100%" border="0"></td>
+            </tr>
+            <tr>
+                <td align="left" class="esd-text">For more details on Service charges and Fees, <a href="https://example.invalid/charges" target="_blank"><strong> click here.</strong></a></td>
+            </tr>
+            <tr>
+                <td align="left" width="30%" class="esd-text">© HDFC Bank <span style="font-size: 3px"></span></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html><img src="https://example.invalid/pixel" width="1" height="1" border="0">

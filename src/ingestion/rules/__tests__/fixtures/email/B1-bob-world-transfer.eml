@@ -1,0 +1,55 @@
+From: Bank Of Baroda <no-reply@bankofbaroda.bank.in>
+To: user@example.com
+Subject: bob World - Transaction Alert
+Date: Wed, 02 Dec 2026 12:57:09 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: B1
+X-Fixture-Note: sanitized; all personal values are fake
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FUND_TRANSFER_SELF_LINKED_ACC</title>
+    <style>
+        body { font-family: 'Acumin Pro', Arial, sans-serif; color: #080F1A; }
+        p, span { font-size: 1rem; line-height: 1.50rem; }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <p>प्रिय ग्राहक, <br>Dear Customer,</p>
+        <p>दिनांक 02/12/2026 को खाता संख्या XXXXXXXXXX5555 से बॉब वर्ल्ड के माध्यम से रु. 2500 डेबिट किया गया
+            एवं
+            बैंक के भीतर सेल्फ-लिंक्ड/तृतीय पक्ष के खाता संख्या XXXXXXXXXX6666 में लेन-देन आई-डी 670000000001 द्वारा
+            अंतरित किया
+            गया- बैंक ऑफ बड़ौदा.</p>
+        <p>Rs. 2500 debited from A/c no. XXXXXXXXXX5555 on 02/12/2026 via bob World and transferred to
+            self-linked/third party within bank A/c no. XXXXXXXXXX6666 with transaction Id 670000000001 - Bank of
+            Baroda.
+        </p>
+        <p>किसी भी प्रतिक्रिया/ सुझाव/ शिकायत के लिए हमसे निम्नलिखित पर संपर्क करें For any Feedback/ Suggestion/
+            Complaints, visit us at –<br>
+            <a
+                href="https://www.bankofbaroda.com/grievance-redressal.htm">https://www.bankofbaroda.com/grievance-redressal.htm</a>
+        </p>
+        <p>बॉब वर्ल्ड के माध्यम से लेन-देन की शुरुआत के लिए धन्यवाद। हम आपके साथ आत्मीयतापूर्ण और दीर्घकालिक संबंधों की
+            कामना करते हैं।<br>
+            Thank you for initiating transaction through bob World. Looking forward to a warm and long lasting
+            association
+            with you.
+        </p>
+        <p>आदर सहित / Yours sincerely,<br>
+            बैंक ऑफ़ बड़ौदा / Bank of Baroda
+        </p>
+        <p>-कृपया इस मेल का जवाब न दें क्योंकि यह एक स्वचालित मेल सेवा है।<br>
+            - Please do not reply to this mail as this is an automated mail service.
+        </p>
+    </div>
+</body>
+
+</html>

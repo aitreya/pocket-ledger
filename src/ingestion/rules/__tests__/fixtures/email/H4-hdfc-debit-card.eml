@@ -1,0 +1,69 @@
+From: HDFC Bank InstaAlerts <alerts@hdfcbank.bank.in>
+To: user@example.com
+Subject: Rs.1234.56 debited via Debit Card **3333
+Date: Fri, 12 Jun 2026 12:45:02 +0530
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: H4
+X-Fixture-Note: sanitized; all personal values are fake
+
+<!doctype html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>HDFC BANK</title><!-- Facebook sharing information tags -->
+    <!--<meta property="og:title" content="HDFC BANK" />-->
+    <style type="text/css">
+        @media screen and (min-device-width: 320px) and (max-device-width: 768px) {
+            table { width: 100%; }
+            .td { padding: 0px 25px; text-align: left; }
+        }
+    </style>
+</head>
+<body>
+    <table width="600" border="0" cellspacing="0" cellpadding="0" align="center">
+        <tbody>
+            <tr>
+                <td><table width="100%"><tbody><tr><td valign="top"><a href="https://example.invalid/banner" target="_blank"><img src="https://example.invalid/banner.jpg" alt width="100%" border="0"></a></td></tr></tbody></table></td>
+            </tr>
+            <tr>
+                <td height="20"></td>
+            </tr>
+            <tr>
+                <td>
+                    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                        <tbody>
+                            <tr>
+                                <td height></td>
+                            </tr>
+                            <tr>
+                                <td align="left" valign="middle" class="td esd-text">Dear Customer,<br>Greetings from HDFC Bank!<br> <br>Rs.1234.56 is debited from your HDFC Bank Debit Card ending 3333 at EXAMPLE EDU IN on 12 Jun, 2026 at 12:44:53.<br> <br>For more details on this transaction, please log in to NetBanking -> Accounts.<br> <br>If you did not authorize this transaction, please report it immediately at:<br>1. When in India (Toll free): 1800 258 6161<br>2. When abroad: 9122 61606160<br>3. Or SMS "BLOCK DEBIT CARD 3333" to 7308080808<br> <br> We're here to support you in every step of the way.<br> <br>Warm regards,<br>HDFC Bank <br> <br>This is a system-generated email. Please do not reply.<br>
+</td>
+                            </tr>
+                            <tr>
+                                <td height="25"></td>
+                            </tr>
+                            <tr>
+                                <td align="left" valign="middle" class="td esd-text">
+
+</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><img src="https://example.invalid/scam-banner.jpg" alt width="100%" border="0"></td>
+            </tr>
+            <tr>
+                <td align="left" class="esd-text">For more details on Service charges and Fees, <a href="https://example.invalid/charges" target="_blank"><strong> click here.</strong></a></td>
+            </tr>
+            <tr>
+                <td align="left" width="30%" class="esd-text">© HDFC Bank <span style="font-size: 3px"></span></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html><img src="https://example.invalid/pixel" width="1" height="1" border="0">

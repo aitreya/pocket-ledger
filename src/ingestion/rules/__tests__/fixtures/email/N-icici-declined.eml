@@ -1,0 +1,83 @@
+From: credit_cards@icicibank.com
+To: user@example.com
+Subject: Transaction alert for your ICICI Bank Credit Card
+Date: Sat, 07 Jun 2025 12:48:09 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: NEG-ICICI-DECLINED
+X-Fixture-Note: sanitized; all personal values are fake
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>ICICI Bank Online</title>
+</head>
+<body topmargin="0">
+<table width="650" border="0" align="center" cellpadding="0" cellspacing="0" style="font-size:0px;">
+  <tbody>
+    <tr>
+      <td><img src="https://example.invalid/top.jpg" width="650" height="86" /></td>
+    </tr>
+    <tr>
+      <td><table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+        <tbody>
+          <tr>
+            <td style="padding:15px;"><table width="580" border="0" align="center" cellpadding="0" cellspacing="0">
+              <tr>
+                <td></td>
+                </tr>
+              <tr>
+                <td height="10" style="text-align:justify;"><font face="Zurich BT, Zurich Cn BT, Arial" color="#000000" style="font-size:14px">
+Dear Customer, <br />
+ <br />
+As the transaction amount exceeds the per transaction limit set for contactless transactions, your transaction of INR 3,000.00 using your ICICI Bank Credit Card XX9999, has been declined on Jun 07, 2025 at 06:17:52. To complete the transaction successfully, please enable the facility using ICICI Bank's Internet Banking/iMobile Pay app. To enable the service, you may even call our Customer Care.<br />
+<br />
+For any further information, please call our Customer Care between 08:00 a.m. and 08:00 p.m.  <br /><br />
+In case you have not done this transaction, to report it please call on 18002662 or SMS BLOCK 1234 to 9215676766 from your registered mobile number and if you are outside India, call on 00914071403333. <br /><br />
+Contact your RM @ Express Relationship Banking 022-44400000.<br /><br /><br />
+Never share your OTP, URN, CVV or passwords with anyone, even if the person claims to be a Bank employee. <br />
+<br />
+Sincerely, <br />
+<br />
+Team ICICI Bank
+                </font></td>
+                </tr>
+              <tr>
+                <td height="10" style="text-align:justify;"></td>
+                </tr>
+              <tr>
+                <td height="1" bgcolor="#ded7bd"></td>
+                </tr>
+              <tr>
+                <td height="10" style="text-align:justify;"></td>
+                </tr><tr>	                <td height="10" style="text-align:justify;"><font face="Zurich BT, Zurich Cn BT, Arial" color="#000000" style="font-size:12px">This is an auto-generated e-mail. Please do not reply.<br />
+                  <br />
+                  Discover a new way of paying your Credit Card bills from your bank account anytime anywhere by using ICICI Bank iMobile Pay. GPRS users, SMS iMobile Pay to 56767661. For details, please <a href="https://example.invalid/click" target="_blank"> <font color="#a41c2b"> click here</font></a>. </font></td>
+                </tr>
+              </table></td>
+          </tr>
+        </tbody>
+      </table></td>
+    </tr>
+    <tr>
+      <td height="25"><font face="Arial" color="#a41c2b" style="font-size:12px">Now banking is more convenient with: </font></td>
+    </tr>
+    <tr>
+      <td><table width="100%"><tbody><tr>
+        <td><font face="Arial" style="font-size:9px">More than
+                    5000<br />	Branches</font></td>
+        <td><font face="Arial" style="font-size:9px">24x7 ATM Services</font></td>
+        <td><font face="Arial" style="font-size:9px">Customer Care</font></td>
+        <td><font face="Arial" style="font-size:9px">                    Internet Banking </font></td>
+        <td><font face="Arial" style="font-size:9px">iMobile Banking</font></td>
+      </tr></tbody></table></td>
+    </tr>
+    <tr>
+      <td style="text-align:justify"><font face="Zurich BT, Zurich Cn BT, Arial" color="#000000" style="font-size:10px;"><a href="https://example.invalid/disclaimer" target="_blank" style="color:#a41c2b;">Disclaimer </font></td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

@@ -1,0 +1,79 @@
+From: slice <noreply@slice.bank.in>
+To: user@example.com
+Subject: ₹1,‌000 has been transferred from Rainy Day
+Date: Sat, 21 Nov 2026 17:39:16 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: S6
+X-Fixture-Note: sanitized; all personal values are fake
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+.text{ font-size:20px; font-weight:400; line-height:28px; }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;"></div>
+<table width="100%" cellspacing="0" cellpadding="0" border="0" align="center">
+<tbody>
+<tr>
+<td align="center">
+<table class="container" width="456" cellpadding="0" cellspacing="0" border="0">
+<tbody>
+
+<tr>
+<td align="left">
+<a href="https://example.invalid/slice">
+<img src="https://example.invalid/slice-logo.png" width="100" alt="slice">
+</a>
+</td>
+</tr>
+
+<tr>
+<td class="text pb-24">
+Hi Alex,
+</td>
+</tr>
+
+<tr>
+<td class="text pb-24">
+You've successfully transferred ₹1,‌000 from your <strong>Rainy Day</strong> atom to your <strong>slice xx4444</strong> savings account.<br><br>Your <strong>Rainy Day</strong> atom new balance is ₹10,‌000.00.
+</td>
+</tr>
+
+<tr>
+<td class="text pb-48">
+Regards,<br>
+Team <span class="strong-text">slice</span>
+</td>
+</tr>
+
+</tbody>
+</table>
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" class="footer-bg">
+<tbody>
+<tr>
+<td class="footer-main">
+<div>
+To talk to us, drop an email to <a href="mailto:help@slice.bank.in">help@slice.bank.in</a>
+</div>
+<div>
+© slice small finance bank. All rights reserved.
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+
+</td>
+</tr>
+</tbody>
+</table>
+<img alt="" src="https://example.invalid/pixel" style="display: none; width: 1px; height: 1px;">
+</body>
+</html>

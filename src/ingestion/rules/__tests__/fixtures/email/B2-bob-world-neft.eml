@@ -1,0 +1,53 @@
+From: Bank Of Baroda <no-reply@bankofbaroda.bank.in>
+To: user@example.com
+Subject: bob World - Transaction Alert
+Date: Wed, 04 Nov 2026 06:01:55 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: B2
+X-Fixture-Note: sanitized; all personal values are fake
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Acumin Pro', Arial, sans-serif; color: #080F1A; }
+        p, span { font-size: 1rem; line-height: 1.50rem; }
+    </style>
+</head>
+
+<body>
+    <p>प्रिय ग्राहक, <br>
+
+        <br>Dear Customer, <br>
+
+        <br>alex को रु.1500 का एनईएफटी बॉब वर्ल्ड के माध्यम से 04/11/2026 को यूटीआर नंबर BARBT26300000001 के साथ
+        स्वीकार किया गया है- बैंक ऑफ़ बड़ौदा <br>
+
+        <br>NEFT of Rs. 1500 to alex is accepted via bob World on 04/11/2026 with UTR no. BARBT26300000001 - Bank
+        of Baroda. <br>
+
+        <br>किसी भी प्रतिक्रिया/सुझाव/शिकायत के लिए हमसे निम्नलिखित पर संपर्क करें- <br>
+        <br>For any Feedback/ Suggestion/ Complaints, visit us at – <br>
+        <a
+            href="https://www.bankofbaroda.com/grievance-redressal.htm">https://www.bankofbaroda.com/grievance-redressal.htm</a>
+        <br>
+
+        <br>बॉब वर्ल्ड के माध्यम से लेन-देन की शुरुआत के लिए धन्यवाद। हम आपके साथ आत्मीयतापूर्ण और दीर्घकालिक संबंधों की
+        कामना करते हैं <br>
+        <br>Thank you for initiating transaction through bob World. Looking forward to a warm and long lasting
+        association with you.<br>
+
+        <br>आदर सहित/ Yours sincerely, <br>
+        बैंक ऑफ़ बड़ौदा/ Bank of Baroda <br>
+
+        <br>- कृपया इस मेल का जवाब न दें क्योंकि यह एक स्वचालित मेल सेवा है। <br>
+        - Please do not reply to this mail as this is an automated mail service. <br>
+    </p>
+</body>
+
+
+</html>

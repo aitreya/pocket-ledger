@@ -1,0 +1,70 @@
+From: HDFC Bank InstaAlerts <alerts@hdfcbank.bank.in>
+To: user@example.com
+Subject: View: Account update for your HDFC Bank A/c
+Date: Mon, 07 Dec 2026 14:41:46 +0530
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: H6
+X-Fixture-Note: sanitized; all personal values are fake
+
+<!doctype html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>HDFC BANK</title><!-- Facebook sharing information tags -->
+    <!--<meta property="og:title" content="HDFC BANK" />-->
+    <style type="text/css">
+        @media screen and (min-device-width: 320px) and (max-device-width: 768px) {
+            table { width: 100%; }
+            .td { padding: 0px 25px; text-align: left; }
+        }
+    </style>
+</head>
+<body>
+    <table width="600" border="0" cellspacing="0" cellpadding="0" align="center">
+        <tbody>
+            <tr>
+                <td><table width="100%"><tbody><tr><td valign="top"><a href="https://example.invalid/banner" target="_blank"><img src="https://example.invalid/banner.jpg" alt width="100%" border="0"></a></td></tr></tbody></table></td>
+            </tr>
+            <tr>
+                <td height="20"></td>
+            </tr>
+            <tr>
+                <td>
+                    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                        <tbody>
+                            <tr>
+                                <td height></td>
+                            </tr>
+                            <tr>
+                                <td align="left" valign="middle" class="td esd-text">Dear Customer,<br><br>Greetings from HDFC Bank!<br><br>We're writing to inform you that Rs.1500.00 has been successfully credited to your HDFC Bank account ending in 2222.<br><br>Transaction Details: <br>a. Date: 07-12-26 <br>b. Sender: JANE DOE (VPA: ********edoe@okhdfcbank) <br>c. UPI Reference No.: 100000000006 <br><br>Need Help? <br>India (Toll-Free): 1800 258 6161 <br>International:  91 22 6160 6160 <br>Or, you can visit your nearest HDFC Bank branch. <br><br>Thank you for banking with HDFC Bank.<br><br>Warm Regards,<br>HDFC Bank
+
+</td>
+                            </tr>
+                            <tr>
+                                <td height="25"></td>
+                            </tr>
+                            <tr>
+                                <td align="left" valign="middle" class="td esd-text">
+
+</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><img src="https://example.invalid/scam-banner.jpg" alt width="100%" border="0"></td>
+            </tr>
+            <tr>
+                <td align="left" class="esd-text">For more details on Service charges and Fees, <a href="https://example.invalid/charges" target="_blank"><strong> click here.</strong></a></td>
+            </tr>
+            <tr>
+                <td align="left" width="30%" class="esd-text">© HDFC Bank <span style="font-size: 3px"></span></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html><img src="https://example.invalid/pixel" width="1" height="1" border="0">

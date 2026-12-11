@@ -1,0 +1,71 @@
+From: YES BANK Alerts <alerts@yes.bank.in>
+To: user@example.com
+Subject: YES BANK - Transaction Alert
+Date: Wed, 09 Dec 2026 16:03:47 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: Y1
+X-Fixture-Note: sanitized; all personal values are fake
+
+<!doctype html>
+<html xmlns:v="urn:schemas-microsoft-com:vml">
+<head>
+	<meta charset="utf-8">
+	<title>YES Bank</title>
+	<style type="text/css">
+		*{ font-family: 'Arial',  Arial, Helvetica, sans-serif; }
+		.border-dot { border-right:2px dotted #4C4C4C; }
+	</style>
+</head>
+<body style="padding:0 !important; margin:0 auto !important;">
+	<table width="504" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tr>
+			<td align="center" valign="top">
+				<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0" >
+					<!-- Logo Row -->
+					<tr>
+						<td width="100%" valign="middle" align="center">
+							<a href="https://www.yesbank.in/" target="_blank"><img src="images/logo.png" alt="YES BANK" border="0"></a>
+						</td>
+					</tr>
+					<!-- Body Text - 1 Row -->
+					<tr>
+						<td align="center" valign="top">
+							<table width="400" cellspacing="0" cellpadding="0" align="center" border="0">
+								<tbody>
+									<tr>
+										<td class="padleftright">
+											Dear Customer,
+										</td>
+									</tr>
+									<tr>
+										<td class="padleftright">
+											Greetings from YES BANK. <br><br>
+INR 180.00 has been spent on your YES BANK Credit Card ending with 1212 at UPI_EXAMPLE on 09-12-2026 at 09:33:46 pm. Avl Bal INR 99,820.00. In case of suspicious transaction, to block your card, SMS BLKCC {Space}{Last 4 digits of card number} to 9840909000 from registered mobile number <br><br>
+You can also write to us at <strong>yestouchcc@yes.bank.in</strong>. If you would like to view any other details regarding your account, please login to YES BANK Net Banking service at <a href=""https://www.yes.bank.in"" target=""_blank"">www.yes.bank.in</a>.<br><br>
+
+Kindly notify the Bank of any unauthorized electronic banking transaction at the earliest, as the longer the delay in reporting, the higher the risk of loss.<br><br>
+
+This is a system generated message. Please do not reply to this mail.
+
+
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</td>
+					</tr>
+					<!-- Regards Row -->
+					<tr>
+						<td valign="middle" align="left">
+							Sincerely,<br>
+							<strong>YES BANK</strong>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+</body>
+<br><p>If you do not wish to receive such e-mail communication in the future, Click <a href="https://example.invalid/unsub">here</a></p></html>

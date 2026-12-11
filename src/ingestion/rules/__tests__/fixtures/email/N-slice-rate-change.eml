@@ -1,0 +1,27 @@
+From: slice <noreply@slice.bank.in>
+To: user@example.com
+Subject: [UPDATE] Your savings interest rate is now 6% p.a.
+Date: Fri, 04 Dec 2026 10:21:29 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: NEG-SLICE-RATE
+X-Fixture-Note: sanitized; all personal values are fake
+
+<html lang="en"><head><style>
+         * { margin: 0; padding: 0; box-sizing: border-box; }
+         .text { font-size: 20px; font-weight: 400; line-height: 28px; }
+         a { color: #ffffff; text-decoration: none; }
+         .footer-main { color: #fff !important; padding: 38px 32px 120px 32px; }
+      </style></head>
+<body>
+<table width="456" cellspacing="0" cellpadding="0" border="0" align="center"><tbody>
+<tr><td><a href="https://example.invalid/slice"><img src="https://example.invalid/slice-logo.png" width="100"></a></td></tr>
+<tr><td>Hi Alex, The RBI has increased the repo rate to 6% p.a.</td></tr>
+<tr><td>Since your slice savings account earns interest at 100% of the RBI repo rate, your savings interest rate has also increased to <b>6% p.a., effective 4 December, 2026.</b></td></tr>
+<tr><td>Interest will continue to be credited to your account daily.</td></tr>
+<tr><td>If you have any questions, we're here to help. You can reach us at help@slice.bank.in or call us on 080 4832 9999. Regards, Team slice</td></tr>
+<tr><td>To talk to us, drop an email to help@slice.bank.in</td></tr>
+<tr><td>© slice small finance bank. All rights reserved.</td></tr>
+</tbody></table>
+</body></html>

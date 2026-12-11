@@ -1,0 +1,69 @@
+From: HDFC Bank InstaAlerts <alerts@hdfcbank.bank.in>
+To: user@example.com
+Subject: View: Account update for your HDFC Bank A/c
+Date: Thu, 10 Dec 2026 17:12:50 +0530
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+X-Fixture-Template: H8
+X-Fixture-Note: sanitized; all personal values are fake
+
+<!doctype html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>HDFC BANK</title><!-- Facebook sharing information tags -->
+    <!--<meta property="og:title" content="HDFC BANK" />-->
+    <style type="text/css">
+        @media screen and (min-device-width: 320px) and (max-device-width: 768px) {
+            table { width: 100%; }
+            .td { padding: 0px 25px; text-align: left; }
+        }
+    </style>
+</head>
+<body>
+    <table width="600" border="0" cellspacing="0" cellpadding="0" align="center">
+        <tbody>
+            <tr>
+                <td><table width="100%"><tbody><tr><td valign="top"><a href="https://example.invalid/banner" target="_blank"><img src="https://example.invalid/banner.jpg" alt width="100%" border="0"></a></td></tr></tbody></table></td>
+            </tr>
+            <tr>
+                <td height="20"></td>
+            </tr>
+            <tr>
+                <td>
+                    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                        <tbody>
+                            <tr>
+                                <td height></td>
+                            </tr>
+                            <tr>
+                                <td align="left" valign="middle" class="td esd-text">Dear Customer,<br><br>Thank you for choosing HDFC Bank.<br><br>Your account XX2222 is credited with INR 5,000.00 on 10/12/26 at 17:12:50 at SAMPLE NAGAR MAIN ROAD via Cash Deposit Machine.<br><br>Your available balance is INR 12,345.67<br><br><br>Did you know?<br>You can check your account statement, pay utility bills and transfer money on HDFC Bank's MobileBanking App.<br><br>Assuring you the best of our services.<br><br>Warm Regards,<br>HDFC Bank.
+</td>
+                            </tr>
+                            <tr>
+                                <td height="25"></td>
+                            </tr>
+                            <tr>
+                                <td align="left" valign="middle" class="td esd-text">
+
+</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><img src="https://example.invalid/scam-banner.jpg" alt width="100%" border="0"></td>
+            </tr>
+            <tr>
+                <td align="left" class="esd-text">For more details on Service charges and Fees, <a href="https://example.invalid/charges" target="_blank"><strong> click here.</strong></a></td>
+            </tr>
+            <tr>
+                <td align="left" width="30%" class="esd-text">© HDFC Bank <span style="font-size: 3px"></span></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html><img src="https://example.invalid/pixel" width="1" height="1" border="0">
