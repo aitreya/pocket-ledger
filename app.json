@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "logger",
+    "name": "Pocket Ledger",
     "slug": "logger",
     "version": "2.0.0",
     "orientation": "portrait",
@@ -18,7 +18,7 @@
         "android.permission.READ_SMS"
       ],
       "adaptiveIcon": {
-        "backgroundColor": "#0F3A6E",
+        "backgroundColor": "#0D0D11",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -34,13 +34,12 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#F7F5F2",
+          "backgroundColor": "#F5F5F7",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
           "dark": {
-            "backgroundColor": "#0B0E14"
-          },
-          "android": {
-            "image": "./assets/images/splash-icon.png",
-            "imageWidth": 76
+            "image": "./assets/images/splash-icon-dark.png",
+            "backgroundColor": "#0D0D11"
           }
         }
       ],

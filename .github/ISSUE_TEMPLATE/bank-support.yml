@@ -1,0 +1,72 @@
+name: Bank or message format request
+description: Ask for a bank's email or SMS alerts to be read by the app.
+title: "Support: <bank> <email/SMS> <kind of message>"
+labels: ["bank support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping add a bank. See [SUPPORTED_BANKS.md](https://github.com/aitreya/pocket-ledger/blob/main/SUPPORTED_BANKS.md) for what's covered and how to save an email as a `.eml` file.
+
+        **This issue is public.** Replace your name, email address, account/card numbers (even the last 4), amounts, balances, reference numbers and payee names with obvious fakes before attaching anything. Never share OTP emails or statements.
+  - type: input
+    id: bank
+    attributes:
+      label: Bank or card
+      placeholder: e.g. Axis Bank savings account, Kotak credit card
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Alert type
+      options:
+        - Email
+        - SMS
+    validations:
+      required: true
+  - type: input
+    id: sender
+    attributes:
+      label: Sender
+      description: The email address the alert comes from, or the SMS sender ID.
+      placeholder: e.g. alerts@axis.bank.in or AX-AXISBK
+    validations:
+      required: true
+  - type: checkboxes
+    id: kinds
+    attributes:
+      label: Kinds of message in this request
+      options:
+        - label: Card spend
+        - label: UPI debit
+        - label: UPI credit
+        - label: Refund / reversal
+        - label: ATM withdrawal
+        - label: NEFT / IMPS / RTGS
+        - label: Mandate / autopay / EMI
+        - label: Other (describe below)
+  - type: textarea
+    id: samples
+    attributes:
+      label: Samples
+      description: |
+        **Email:** attach the anonymised `.eml` file, renamed to `.txt` or zipped (GitHub doesn't accept `.eml`). If the body is encoded and you can't edit it, paste the email text as shown on screen instead, plus its subject.
+        **SMS:** paste the anonymised text.
+        One sample per kind of message.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What each sample should become
+      description: For each sample, the amount, debit or credit, payee, account last 4 and date it shows, using the fake values you put in.
+      placeholder: |
+        Sample 1: 500.00, debit, John Doe, XX1234, 05 Dec 2026
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I replaced my personal details in every sample with fake values.
+          required: true

@@ -6,6 +6,8 @@ Most Indian banks send a message for every payment. Pocket Ledger reads those me
 
 ## Features
 
+**[Supported banks →](SUPPORTED_BANKS.md)** Covers which banks' SMS and emails are read, and how to request a new one.
+
 - **Bank SMS:** about 355 parsing rules covering 50+ Indian banks, cards, wallets and payment apps.
 - **Bank emails:** reads alerts from Gmail over IMAP with an app password. It searches only known bank senders, and the password stays in Android's encrypted storage. Included: HDFC Bank, slice, Bank of Baroda, ICICI Bank and YES Bank.
 - **One payment, one entry:** when the same payment arrives as both an SMS and an email, it's recorded once. Matching uses the UPI/UTR reference, or else amount, time and account.
@@ -97,7 +99,7 @@ Stack: Expo SDK 56, React Native 0.85, expo-router, expo-sqlite, Zustand, Reanim
 - Android only.
 - Small Bank of Baroda UPI payments may be missed once SMS alerts stop: BoB doesn't email UPI alerts.
 - Email sync runs when the app is opened. There is no background sync.
-- Email parsing rules exist for five banks so far. Other banks' emails are ignored until a rule is added.
+- Email parsing rules exist for five banks so far. Other banks' emails are ignored until a rule is added. To get one added, see [Request a bank or email format](SUPPORTED_BANKS.md#request-a-bank-or-email-format).
 
 ## License
 
