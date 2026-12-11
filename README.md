@@ -30,6 +30,17 @@ Because it reads SMS, the app can't be distributed through Google Play. It's mea
 
 Download the APK from [Releases](../../releases) and open it on the phone (allow installs from unknown sources once). Release builds are for 64-bit ARM phones (`arm64-v8a`), which covers nearly every Android phone from the last several years.
 
+**"App blocked to protect your device".** In India, Google Play Protect blocks any app that reads SMS when it's installed from a browser, chat app or file manager. This applies to every app with SMS access, not just this one. Install it one of two ways:
+
+- **Pause Play Protect while installing.** Open the Play Store, tap your profile picture → **Play Protect** → the gear icon, and turn off **Scan apps with Play Protect**. Install the APK, then turn the setting back on.
+- **Install over USB from a computer.** Turn on USB debugging on the phone (Settings → About phone → tap **Build number** seven times, then Settings → System → Developer options → **USB debugging**), connect it, and run:
+
+  ```sh
+  adb install -r ledger-<version>-arm64.apk
+  ```
+
+  Installs over USB aren't blocked, and `-r` updates an installed copy without losing its data.
+
 To read bank emails, create a Gmail [app password](https://myaccount.google.com/apppasswords) (needs 2-Step Verification). Then go to **Settings → Sources & rules → Email alerts → Connect**.
 
 ## Build from source
